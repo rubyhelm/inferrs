@@ -32,14 +32,14 @@ Most LLM serving stacks force a trade-off between features and resource usage.
 **macOS / Linux**
 
 ```bash
-brew tap ericcurtin/inferrs
+brew tap rubyhelm/inferrs
 brew install inferrs
 ```
 
 **Windows**
 
 ```powershell
-scoop bucket add inferrs https://github.com/ericcurtin/scoop-inferrs
+scoop bucket add inferrs https://github.com/rubyhelm/scoop-inferrs
 scoop install inferrs
 ```
 
